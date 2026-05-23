@@ -1,0 +1,6 @@
+prompt,reference_answer
+What is machine learning?,Machine learning is a subset of AI where systems learn patterns from data to make predictions.
+Explain overfitting in machine learning.,Overfitting happens when a model memorizes the training data and performs poorly on unseen data.
+What is gradient descent?,Gradient descent is an optimization algorithm used to minimize a loss function.
+What is NLP?,Natural Language Processing is a field of AI focused on understanding and generating human language.
+What is a transformer model?,A transformer model uses self-attention mechanisms to process and generate sequences efficiently.
